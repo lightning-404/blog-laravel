@@ -30,13 +30,13 @@ Storage (لرفع الصور)
 ## 📸 لقطات شاشة من المشروع
 
 ### 🏠 الصفحة الرئيسية
-![Dashboard](public/screenshots/Dashboard.jpg)
+![Dashboard](storage/app/public/blogs/Dashboard.jpg)
 
 ### 🛠 لوحة التحكم
-![Control](public/screenshots/Control.jpg)
+![Control](storage/app/public/blogs/Control.jpg)
 
 ### المفضله
-![Favorite](public/screenshots/Favorite.jpg)
+![Favorite](storage/app/public/blogs/Favorite.jpg)
 
 
 
